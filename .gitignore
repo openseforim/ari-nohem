@@ -5,3 +5,5 @@ data/work/pilot/verses_out.txt
 data/work/u*/
 logs/
 __pycache__/
+data/work/part1/**/*.png
+data/work/part1/*.png
