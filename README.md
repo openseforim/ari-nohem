@@ -11,10 +11,10 @@ against the scan, an English translation, and the scripts that build the reader.
 
 | Part | Pages | Status |
 |---|---|---|
-| 1. The author's preface: to Joseph Ḥamiz | pp. XXI–XXII (files p027–p028) | 09-Dec-2026 (pilot). Hebrew checked against the scan line by line; 5 rows; 3 uncertain places. |
-| 2. Chapter 1 | pp. 1–5 (files p039–p042, and p043 to its first paragraph break) | 09-Dec-2026 (pilot). Hebrew checked against the scan line by line; 11 rows; 20 uncertain places. |
+| 1. The author's preface: to Joseph Ḥamiz | pp. XXI–XXII (files p027–p028) | 09-Dec-2026 (pilot). Hebrew checked against the scan line by line; 5 rows; 3 notes. |
+| 2. Chapter 1 | pp. 1–5 (files p039–p042, and p043 to its first paragraph break) | 09-Dec-2026 (pilot). Hebrew checked against the scan line by line; 11 rows; 21 notes. |
 
-In the two parts: 83 Bible references and 16 other references (Mishnah, Talmud, Midrash, *Kuzari*, *Mishneh Torah*), each compared with the
+In the two parts: 83 Bible references and 19 other references (Mishnah, Talmud, Midrash, *Kuzari*, *Mishneh Torah*, *Pardes Rimmonim*, *Avodat ha-Kodesh*, the letter of Naḥmanides), each compared with the
 Sefaria text on disk (`data/work/pilot/refs.txt`).
 
 Not translated yet: Chapters 2–31 and the closing of the letter (pp. 5–80, files p043–p118); the notes of the
@@ -32,8 +32,11 @@ Three, chs. 24–31 (pp. 62–80), then the closing of the letter with the date 
   [National Library of Israel](https://www.nli.org.il/en/books/NNL_ALEPH990019885000205171/NLI) (public domain),
   140 images of about 1000 × 1600 px. Page files `pNNN` follow the order of the library's viewer: p009–p038 are
   pp. III–XXXII (file number − 6), p039–p135 are pp. 1–97 (file number − 38).
-- **To check readings (not done yet):** the edition of N. S. Libowitz, Jerusalem 1929 (its notes may be in
-  copyright: readings only); HathiTrust uc1.a0012351383 (a second copy of the 1840 edition).
+- **Compared edition:** N. S. Libowitz, Jerusalem 1929 (HebrewBooks 31447). The preface and Chapter 1 were compared
+  with it word by word on 09-Dec-2026 (its pp. 1–6); its readings are in the notes. The Hebrew column stays the 1840
+  text. Where the 1840 word is an error and the 1929 word is clear, the English follows 1929 and the note says so.
+- **Outside review:** `QUESTIONS_FOR_MODELS.md` (the questions) and `data/review/gpt-answers-2026-12-09.md` (the
+  answers of GPT, as received). What we checked ourselves is in `data/review/REVIEW.md`.
 - **Studies:** Y. Dweck, *The Scandal of Kabbalah* (Princeton 2011), in copyright, not used.
 
 ## Method
