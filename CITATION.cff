@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Leone Modena, Ari Nohem: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "A Venetian rabbi's case against the Kabbalah and the antiquity of the Zohar, written in 1639, with an English translation. Hebrew and English in aligned rows; Hebrew from Kraken OCR checked against the scan."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/ari-nohem/"
+repository-code: "https://github.com/openseforim/ari-nohem"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
