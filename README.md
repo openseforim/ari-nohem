@@ -35,20 +35,31 @@ against the scan, an English translation, and the scripts that build the reader.
 | 22. Chapter 21 | pp. 55–56 | 10-Dec-2026. 12 rows; 12 notes. |
 | 23. Chapter 22 | pp. 56–57 | 10-Dec-2026. 7 rows; 6 notes. |
 | 24. Chapter 23 (end of Part Two) | pp. 58–61 | 10-Dec-2026. 39 rows; 17 notes. |
+| 25. Chapter 24 (start of Part Three) | pp. 62–63 | 10-Dec-2026. 14 rows; 12 notes. |
+| 26. Chapter 25 | pp. 64–67 | 10-Dec-2026. 33 rows; 23 notes. |
+| 27. Chapter 26 | pp. 67–70 | 10-Dec-2026. 34 rows; 18 notes. |
+| 28. Chapter 27 | pp. 70–72 | 10-Dec-2026. 20 rows; 10 notes. |
+| 29. Chapter 28 | pp. 72–74 | 10-Dec-2026. 20 rows; 8 notes. |
+| 30. Chapter 29 | pp. 74–76 | 10-Dec-2026. 19 rows; 10 notes. |
+| 31. Chapter 30 | pp. 76–78 | 10-Dec-2026. 22 rows; 11 notes. |
+| 32. Chapter 31, "the last chapter" (end of Part Three) | pp. 78–80 | 10-Dec-2026. 14 rows; 13 notes. |
+| 33. The closing of the letter | p. 80 | 10-Dec-2026. 8 rows; 7 notes. |
 
 In all parts the Hebrew was checked against the scan line by line, and each reference in the English was compared
 with the Sefaria text on disk (lists: `data/work/pilot/refs.txt`, `data/work/part1/refs*.txt`,
-`data/work/part2/refs*.txt`). A source that is not on disk (*Sefer ha-Emunot*, *Beḥinat ha-Dat*, *Matsref
+`data/work/part2/refs*.txt`, `data/work/part3/refs*.txt`). A source that is not on disk (*Sefer ha-Emunot*, *Beḥinat ha-Dat*, *Matsref
 la-Ḥokhmah*, *Sefer Yuḥasin*, *Iggeret Ḥamudot*, the responsa of Solomon Luria, *Tola'at Ya'akov*) is given as the
 author gives it, and the note says that it is not checked. The *Zohar* on disk has no leaf numbers: a passage of it
-was found by its words, and a leaf number is the author's. Chapters 2–10 were done by five agents and Chapters 11–23
-by nine, each with the brief `scripts/BRIEF.md`.
+was found by its words, and a leaf number is the author's. Chapters 2–10 were done by five agents, Chapters 11–23
+by nine and Chapters 24–31 with the closing by six, each with the brief `scripts/BRIEF.md`.
 
 Chapter 13 has the one footnote of the author in these parts (p. 37, on the books that Pico della Mirandola saw in
 Rome). The print marks it with `*)`; the reader gives it the number 1.
 
-Not translated yet: Part Three, Chapters 24–31, and the closing of the letter (pp. 62–80, files
-p100–p118); the notes of the edition, "by an anonymous man" (pp. 81–97, files p119–p135; they are keyed to page and
+The author's text is complete: the preface, the 31 chapters and the closing of the letter. The print dates the
+completion to Kislev 5399 (November–December 1638) and has no signature.
+
+Not translated: the notes of the edition, "by an anonymous man" (pp. 81–97, files p119–p135; they are keyed to page and
 line); the editor's Hebrew introduction (pp. III–XX, files p009–p026); the summaries of the chapters (pp. XXIII–XXXII,
 files p029–p038).
 
@@ -62,7 +73,7 @@ Three, chs. 24–31 (pp. 62–80), then the closing of the letter with the date 
   140 images of about 1000 × 1600 px. Page files `pNNN` follow the order of the library's viewer: p009–p038 are
   pp. III–XXXII (file number − 6), p039–p135 are pp. 1–97 (file number − 38).
 - **Compared edition:** N. S. Libowitz, Jerusalem 1929 (HebrewBooks 31447), made from a manuscript. The preface and
-  Chapters 1–23 were compared with it (its pp. 1–74); its readings are in the notes. It has a summary line under
+  all 31 chapters and the closing were compared with it (its pp. 1–98); its readings are in the notes. It has a summary line under
   each chapter heading, which the 1840 print lacks. The Hebrew column stays the 1840 text. Where the 1840 word is an
   error and the 1929 word is clear, the English follows 1929 and the note says so.
 - **Outside review:** `QUESTIONS_FOR_MODELS.md` (the questions) and `data/review/gpt-answers-2026-12-09.md` (the

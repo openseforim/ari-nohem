@@ -7,9 +7,8 @@ SUBTITLE = "The Roaring Lion (1639): a rabbi's case against the Kabbalah and the
 EDITION = "ed. J. Fürst, Leipzig 1840"
 SCAN_NAME = "the scan of the National Library of Israel"
 NOTES_HEAD = ""
-REST = ("Part Three: Chapters 24–31 and the closing of the letter (pp. 62–80), the notes of the edition "
-        "(pp. 81–97), the editor's Hebrew introduction (pp. III–XX) and the summaries of the chapters "
-        "(pp. XXIII–XXXII)")
+REST = ("The notes of the edition (pp. 81–97), the editor's Hebrew introduction (pp. III–XX) and the summaries of "
+        "the chapters (pp. XXIII–XXXII)")
 
 # Page files are the images of the National Library of Israel copy, in the order of its viewer (140 images):
 # p007 Hebrew title; p009-p038 = pp. III-XXXII (roman page = file number - 6); p039-p135 = pp. 1-97 (page = file - 38).
@@ -141,6 +140,49 @@ PARTS = {
          "Isaac of Acre's inquiry, from Sefer Yuḥasin: Moses de León's oath, his widow's statement, and the test "
          "of the quire; the new Zohar material from Salonika and the forged Sefer ha-Yashar; the end of Part Two",
          _pages(96, 99)),
+    25: ("Chapter 24: Divine names work no wonders",
+         "The opening of Part Three. Maimonides (Guide 1:61) against the writers of amulets; the \"tested and "
+         "tried\" books of charms never worked for the author or his friends; Moses, and Hananiah, Mishael and "
+         "Azariah, got their miracles by prayer and not by names",
+         _pages(100, 101)),
+    26: ("Chapter 25: The wonder-tales about the Ari, and the testimony against them",
+         "The miracle stories about Luria and Vital that Delmedigo collected; against them, what the author saw "
+         "and heard himself: the outcry at a deathbed, Abulafia's denial, Luria's life as a merchant, and what the "
+         "disciples of Vital and Sarug said in Venice",
+         _pages(102, 104) + ["p105-4"]),
+    27: ("Chapter 26: The piety of the kabbalists proves nothing",
+         "Simple believers are the most careful in every religion, and many kabbalists are proud: the Zohar's "
+         "praise of R. Simeon bar Yoḥai, the claims of the Ari, the attacks on Maimonides and Abravanel, and "
+         "Sarug at a circumcision feast",
+         ["p105+4"] + _pages(106, 107) + ["p108-5"]),
+    28: ("Chapter 27: The ten sefirot against the unity of God",
+         "Maimonides, Albo and Ma'arekhet ha-Elohut remove all positive attributes from God, and the kabbalists "
+         "put ten in him; Rivash: the Christians believe in the Trinity and the kabbalists in the tenfoldness; "
+         "creation from nothing, at once, is the greater glory",
+         ["p108+5", "p109", "p110-6"]),
+    29: ("Chapter 28: An error in this lore is not forgiven",
+         "Against the claim of the Bahir, the Zohar and Cordovero that one who errs in this lore is forgiven or "
+         "even rewarded; in faith a hair's breadth of error is fatal; by Maimonides and by the conditions of the "
+         "author's son-in-law, almost nobody is fit for it",
+         ["p110+6", "p111", "p112-7"]),
+    30: ("Chapter 29: Printing spread the Kabbalah",
+         "In manuscript few could study it; the printing of the Zohar let any buyer study it, and error grew; "
+         "Isserles, the rabbis for and against the printing, and the Messiah who did not come after the Zohar was "
+         "printed",
+         ["p112+7", "p113", "p114-5"]),
+    31: ("Chapter 30: The sefirot, prayer, and the need on high",
+         "Whether the sefirot are essence or vessels, each answer makes God many or bodily, or like the Trinity; "
+         "against prayer to single sefirot (Del Medigo, Isserles) and the doctrine that worship below is a need "
+         "on high",
+         ["p114+5", "p115", "p116-9"]),
+    32: ("Chapter 31: Pico, Reuchlin and the Christian use of the Kabbalah",
+         "The last chapter, which the author nearly left out: Pico della Mirandola's theses and the later "
+         "Christian authors who found supports for their faith in the Kabbalah and its terms; the end of Part Three",
+         ["p116+9", "p117", "p118-3"]),
+    33: ("The closing of the letter",
+         "To Ḥamiz: do not answer and do not try to change my mind; the true tradition is that of Avot 1:1; the "
+         "author asks pardon of any author he offended; dated Kislev 5399",
+         ["p118+3"]),
 }
 
 ABOUT = """Judah Aryeh (Leone) Modena (1571–1648), rabbi and preacher in Venice, wrote <i>Ari Nohem</i> ("The Roaring
@@ -191,7 +233,7 @@ WORK = {"schema": 1, "slug": "ari-nohem", "order": 28, "kind": "translation",
         "title": "Leone Modena, *Ari Nohem*", "short_title": "*Ari Nohem*", "title_he": TITLE_HE,
         "author": "Judah Aryeh (Leone) Modena (1571–1648)",
         "source_lang": "Hebrew",
-        "status_label": "In progress · Parts One and Two, Chapters 1–23 of 31",
+        "status_label": "Complete · the preface, 31 chapters and the closing of the letter",
         "start": "part-01.html", "start_label": "The author's preface",
         "summary": "A Venetian rabbi's case against the Kabbalah and the antiquity of the Zohar, written in 1639, "
                    "with an English translation.",

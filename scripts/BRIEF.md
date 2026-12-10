@@ -23,12 +23,12 @@ Fürst, Leipzig 1840, in Rashi script. Page files: `pNNN` = printed page NNN −
 
 ## Step 1: check the Hebrew against the scan, line by line
 
-1. `py -3.13 -I scripts/crops.py data/work/part2/crops pNNN` makes 2× strips (`pNNN_1.png` … `pNNN_5.png`).
+1. `py -3.13 -I scripts/crops.py data/work/part3/crops pNNN` makes 2× strips (`pNNN_1.png` … `pNNN_5.png`).
    Read **at most 6 pictures in one message**.
 2. Compare every line of the raw OCR with the strip. Correct the letters to what is printed. Keep the spelling,
    the abbreviations and the punctuation of the print (full stops and colons; no added commas). Keep the printed
    lines as lines. Never "correct" a word from memory or from sense: if a word looks wrong, enlarge it:
-   `py -3.13 -I scripts/zoom.py data/work/part2/z.png pNNN:x0,y0,x1,y1` (page pixels, 4×). A strip `k` starts at
+   `py -3.13 -I scripts/zoom.py data/work/part3/z.png pNNN:x0,y0,x1,y1` (page pixels, 4×). A strip `k` starts at
    page y = 64 + 290·(k−1); strip pixels are 2× page pixels. If the print itself is wrong, keep it and give it a ⚠
    note in the English.
 3. File format of `data/he/pNNN.txt`:
@@ -41,17 +41,17 @@ Fürst, Leipzig 1840, in Rashi script. Page files: `pNNN` = printed page NNN −
      about colon against full stop when you read the scan: enlarge when in doubt. A row can run over a page end:
      then the page file simply ends in the middle of the row and the next page file goes on (no empty line at the
      page end); when the page ends with a colon, the file ends with one empty line.
-   - The strips `data/work/part2/crops/pNNN_k.png` of all pages p065–p099 are made already: do not make them
+   - The strips `data/work/part3/crops/pNNN_k.png` of all pages p100–p118 are made already: do not make them
      again.
    - a break inside a printed line: end the line at the colon, empty line, then the rest of the printed line as a
      new line (see `דרכם` in `data/he/p039.txt`).
 4. **Boundary pages.** A page that your unit shares with another agent's chapter: write only your part of it, to
-   `data/work/part2/pNNN.<your letter>.txt`, in the same format (with the `@ N` line only if your part starts the
+   `data/work/part3/pNNN.<your letter>.txt`, in the same format (with the `@ N` line only if your part starts the
    page). Your task text names these pages. All other pages of your unit: write `data/he/pNNN.txt`.
 
 ## Step 2: compare with the Jerusalem 1929 edition
 
-`py -3.13 -I scripts/lib1929.py data/work/part2/L<your letter> FIRST LAST` renders its pages as half-page pictures
+`py -3.13 -I scripts/lib1929.py data/work/part3/L<your letter> FIRST LAST` renders its pages as half-page pictures
 (square type, easy to read); add `sheet` to get a contact sheet and find your chapter. Read your chapters there and
 list every place where its words differ from the 1840 print in more than spelling. The Hebrew files stay the 1840
 text. The differences go into the notes (Step 3). Do not copy or translate the footnotes of that edition; you may
@@ -68,8 +68,8 @@ heading + the rows) of the chapter.
 - **Biblical and rabbinic phrases:** Modena writes in a mosaic of verses. Give the reference in square brackets
   after the phrase: `[Isa 17:6]`, `[Sanhedrin 94a]`, `[Mishnah Avot 4:11]`, `[Genesis Rabbah 93:6]`. Abbreviations of
   the Bible books as in `scripts/verses.py`. **Check every reference against the text on disk, never from memory:**
-  write `data/work/part2/refs<letter>.txt` (lines `Isa 17:6 <the Hebrew words>`; `B: <phrase>` searches the Bavli)
-  and run `py -3.13 scripts/verses.py data/work/part2/refs<letter>.txt`; for other works
+  write `data/work/part3/refs<letter>.txt` (lines `Isa 17:6 <the Hebrew words>`; `B: <phrase>` searches the Bavli)
+  and run `py -3.13 scripts/verses.py data/work/part3/refs<letter>.txt`; for other works
   `py -3.13 scripts/find_phrase.py FOLDER "phrase"` (folders of
   `C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria`: Tanakh, Mishnah, Bavli, "Midrash Rabbah",
   "Jewish Thought" (Kuzari, Guide for the Perplexed, Sefer HaIkkarim, Akeidat Yitzchak, Duties of the Heart,
