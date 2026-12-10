@@ -1,0 +1,78 @@
+{
+ "1": {
+  "he": "אשר למד חכמה זו מפי עזריא די-פאנו",
+  "note": "The kabbalist Menahem Azariah da Fano. Chapter 1 itself names him \"R. Ezra of Fano\"; the key spells the name עזריא די-פאנו, and the English keeps that form."
+ },
+ "2": {
+  "he": "ולא ראו מאורות מימים",
+  "note": "The print has מימים (checked in the scan), not מימיו as in Chapter 1 or מימיהם; the sense is the same: \"never in their days\"."
+ },
+ "3": {
+  "he": "גם אדושם התחיל להוכיח את איוב",
+  "note": "The print has אדושם, without an abbreviation mark (checked in the enlarged scan). In Job 38–41 it is God who reproves Job; the word is read as a name of God (perhaps an abbreviation of אדון and שם), and the rendering is not certain."
+ },
+ "4": {
+  "he": "המורה פרק כ\"א חלק א'",
+  "note": "The print has כ\"א, 21 (checked in the enlarged scan). Chapter 7 cites *Guide* 1:61 (ס\"א), the chapter on the names of God derived from his actions; the key's number is an error, perhaps of reading ס as כ."
+ },
+ "5": {
+  "he": "מאשרם המחבר בעלי המקובלים",
+  "note": "The print has מאשרם (checked in the enlarged scan), which gives no sense here; the translation reads מאשים, \"blames\"."
+ },
+ "6": {
+  "he": "עקום עליו הכתוב",
+  "note": "The print has עקום (checked in the enlarged scan); the translation reads יקום, \"let the verse rise against him\". The verse is a blend of Isa 9:16 and Ps 63:12."
+ },
+ "7": {
+  "he": "בתשובה סי' קנ\"ו",
+  "note": "The print has קנ\"ו, 156. Chapter 9 itself (p. 21) and Chapter 13 cite the responsum of Rivash as no. 157 (קנ\"ז), which is its number in the printed responsa."
+ },
+ "8": {
+  "he": "הוא בעל עבודת ה'",
+  "note": "The print has עבודת ה'; read as an abbreviation of *Avodat ha-Kodesh*, the book of Meir ibn Gabbai, which answers Rivash (see Chapter 9)."
+ },
+ "9": {
+  "he": "בס' עבודת ה'",
+  "note": "As in note 8: the print has עבודת ה', read as *Avodat ha-Kodesh* of Meir ibn Gabbai."
+ },
+ "10": {
+  "he": "מתשובת הריב\"ש קנ\"ו נזכרת לעיל",
+  "note": "Again קנ\"ו, 156, in the print; Chapter 13 itself has 157 (קנ\"ז). See note 7."
+ },
+ "11": {
+  "he": "והחייט עצמו מפרש המערכת אלהות",
+  "note": "The letter-spaced name is hard to read in the Rashi type (the last letter can be ט or ע); it is read as החייט, Judah Ḥayyat, the commentator of Ma'arekhet ha-Elohut, whom Modena cites in Chapter 16."
+ },
+ "12": {
+  "he": "ועכ\"פ נוטה מכל הצדדים",
+  "note": "The verb is read נוטה, \"inclines\"; the print can also be read נועה. The sense is that the evidence points on all sides to a new composition."
+ },
+ "13": {
+  "he": "וכל איש מודה אל האמת יחוה בו",
+  "note": "The verb is read יחוה, \"will declare\" (Rashi ח, which the OCR read as ק)."
+ },
+ "14": {
+  "he": "# פרק ח\"י",
+  "note": "The heading is printed ח\"י, with the two letters in reverse order; the chapter is 18 (י\"ח)."
+ },
+ "15": {
+  "he": "כל חכמי ישראל: עד\"מ",
+  "note": "The mark after ישראל is faint: it can be a colon or a raised point. It is taken as a colon, so a row ends here."
+ },
+ "16": {
+  "he": "# פרק כה",
+  "note": "The heading is printed כה (the second letter is damaged and looks like ה); the chapter is 20 (כ')."
+ },
+ "17": {
+  "he": "# פרק א\"ד",
+  "note": "The heading is printed א\"ד; the chapter is 21 (כ\"א)."
+ },
+ "18": {
+  "he": "על שולחן יקד",
+  "note": "The print reads יקד; the English follows יקר, \"costly\", which the sense needs."
+ },
+ "19": {
+  "he": "# פרק ז\"ד",
+  "note": "The heading is printed ז\"ד; the chapter is 27 (כ\"ז)."
+ }
+}

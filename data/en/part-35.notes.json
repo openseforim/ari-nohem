@@ -1,0 +1,46 @@
+{
+ "1": {
+  "he": "נמצא כ\"י אצל המחבר עצמו שנת ת\"לב לאלף החמישי",
+  "note": "The print has ת\"לב, 432 (checked in the enlarged scan). The year 432 of the fifth millennium (672 CE) cannot be a date for a Venetian scholar of the Renaissance; the number seems to be wrong in the print. The translation keeps it. \"With the author himself\" is literal; it is not clear if the author is Corcos or Modena."
+ },
+ "2": {
+  "he": "[גם הגאון ר' מרדכי קורקס ... חלק א' דף 798]",
+  "note": "The author's square bracket opens at גם הגאון and closes after 798, across a printed colon (להביאו לדפוס:). By the row rule the bracket is divided between two rows. *Kiryat Sefer* is the Hebrew title of Bartolocci's *Bibliotheca Magna Rabbinica*; Wolf's work is the *Bibliotheca Hebraea*. The page numbers are not checked."
+ },
+ "3": {
+  "he": "קלות ההאמנה והסתים",
+  "note": "The second word is not clear in the scan: it seems to read והסתים, with a mark over the second letter. The rendering \"the obscure things\" (from סתם, \"hidden\") is not certain."
+ },
+ "4": {
+  "he": "ויכלת להם לפלס לפניהם אורח ליפות הדבר . ולהכין העולה לסבב ולהמשך אחריהם",
+  "note": "The subject is not clear. The translation takes it as the kabbalists, who were able to make their teaching attractive and draw others after them. ויכלת is printed so (for ויכולת)."
+ },
+ "5": {
+  "he": "אנשים מליאים תורה כרמון לא ראו אורות מימיהם",
+  "note": "The row seems to give the kabbalists' view of the Talmudic scholars: men full of Torah \"have not seen lights\", their prayer is not accepted, and so on. The translation keeps the plain words without marking them as a quotation."
+ },
+ "6": {
+  "he": "גולת הכותרת . ע\"י . פ\"ה",
+  "note": "The abbreviations ע\"י and פ\"ה are not resolved; they are titles of honour of Maimonides. They are left in Hebrew."
+ },
+ "7": {
+  "he": "שנת תכ\"ו לרגלי הישרים",
+  "note": "426 = 1665/66, the year of Shabbetai Zevi. לרגלי הישרים stands where a date usually has לפ\"ק (\"by the short count\"); it is perhaps a phrase whose marked letters give the number. The rendering is literal. *Naḥalat Shiv'ah* is by R. Samuel ben David ha-Levi; the number of the responsum (פ\"א) is not checked."
+ },
+ "8": {
+  "he": "נולדה ונתחקה",
+  "note": "The print has ונתחקה (\"and was engraved\", from חקק); one would expect ונתחזקה, \"and grew strong\". The translation follows the print."
+ },
+ "9": {
+  "he": "מאן דבעי למנדע חוכמתא קדישא דיהודאי וכו' יסתכל בשלהובא",
+  "note": "In the *Zohar* (Sefaria's text, Bereshit) the words are מאן דבעי למנדע חכמתא דיחודא קדישא יסתכל בשלהובא, \"whoever wishes to know the wisdom of the holy unity, let him look at the flame\". The print has דיהודאי, \"of the Jews\"; it is not clear if the change is the editor's or a misprint. The translation follows the print."
+ },
+ "10": {
+  "he": "תרין אינון וחד דאשתתף בהון . ואינון תלת . וכד הויין תלת אינון חד",
+  "note": "This passage is not found in the *Zohar* text on disk (search for וחד דאשתתף: no result), in agreement with the writer's remark. The \"three faces\" and \"three knots of faith\" in the row before are not checked as phrases; תלת קשרין and קשרא דמהימנותא occur in the *Zohar*."
+ },
+ "11": {
+  "he": "בסוף הקונטרס אשר הוספתי עליו]:",
+  "note": "The print has a closing square bracket here and no opening bracket (checked in the enlarged scan). The bracket perhaps was meant to begin at כאשר תמצא. The English keeps the closing round bracket only."
+ }
+}

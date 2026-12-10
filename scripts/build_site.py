@@ -65,7 +65,7 @@ def work_json():
     oslib.work_json(DOCS, C.WORK)
 
 
-def parse_pages(stems):
+def parse_pages(stems, seq=False):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
     # a call: a number and ')' right after a word or a full stop. The print numbers the notes through the whole
@@ -94,7 +94,8 @@ def parse_pages(stems):
         for l in body:
             s = l.strip()
             def num(m):
-                nonlocal_seq[0] = int(m.group(1)); local[m.group(1)] = nonlocal_seq[0]; CALLS[(stem, m.group(1))] = nonlocal_seq[0]
+                # seq: the print numbers the notes from 1 on each page; number them through the part
+                nonlocal_seq[0] = nonlocal_seq[0] + 1 if seq else int(m.group(1)); local[m.group(1)] = nonlocal_seq[0]; CALLS[(stem, m.group(1))] = nonlocal_seq[0]
                 return f"⟦{nonlocal_seq[0]}⟧"
             s = call.sub(num, s)
             lead = re.match(r"⟦\d+⟧\s*", s)
@@ -143,9 +144,24 @@ def fmt_en(text, before=""):
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
 
 
+def note_links(num):
+    """Links between the keyed notes of the edition and the rows of the text (data/en/part-NN.links.json, made by
+    scripts/note_links.py): the links of this part's rows, and the notes that are on this part's rows."""
+    links, back = {}, {}
+    for f in sorted((ROOT / "data" / "en").glob("part-*.links.json")):
+        src = int(f.name[5:7])
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if src == num:
+            links = d
+        for u, v in d.items():
+            if v["part"] == num:
+                back.setdefault(v["row"], []).append(f"part-{src:02d}.html#{u}")
+    return links, back
+
+
 def part_page(num):
     title, subtitle, stems = PARTS[num]
-    units, notes = parse_pages(stems)
+    units, notes = parse_pages(stems, num in getattr(C, "FN_SEQ", ()))
     en = read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
     fn_en = read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.fn.en.txt")
     warn = json.loads((ROOT / "data" / "en" / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
@@ -156,6 +172,7 @@ def part_page(num):
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     rows, cur = [], None
     segs = seg_rows(num)
+    links, back = note_links(num)
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -175,6 +192,11 @@ def part_page(num):
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h, None), fmt_en(x)
+        if f"u{i}" in links:  # a keyed note of the edition: its key leads to the row of the text
+            en_html = re.sub(r'\[(p\. \d+, line \d+)\]', lambda m: f'[<a href="{links[f"u{i}"]["href"]}" '
+                             f'title="To this place in the text">{m.group(1)}</a>]', en_html, count=1)
+        for href in back.get(i, []):  # a row of the text that a note of the edition is on
+            en_html += f' <span class="ref">[<a href="{href}">note of the 1840 edition</a>]</span>'
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     fnrows = []

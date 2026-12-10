@@ -1,0 +1,38 @@
+{
+ "1": {
+  "he": "שלא ובינום בנקל",
+  "note": "The print has ובינום (checked in the enlarged scan), a misprint for יבינום, \"they would understand them\"; the translation follows the sense."
+ },
+ "2": {
+  "he": "החלט הספרים חאלה",
+  "note": "The print has חאלה (checked in the enlarged scan), a misprint for האלה, \"these\"."
+ },
+ "3": {
+  "he": "דף ג' ע\"ג",
+  "note": "The leaf numbers of the printed footnotes are read from small Rashi type. There some letters are hard to tell apart (ר and י, א and ח, כ and נ); where the glyph was not clear, the reading that keeps a list of leaves in order was taken (for example י\"ג, י\"ח, י\"ד, י\"ו). Single figures in these lists can be wrong. The letters ע\"א–ע\"ד after a leaf number are given as columns a–d."
+ },
+ "4": {
+  "he": "ובקבץ כ\"י אצל רד\"א אס\"ו מרובע",
+  "note": "רד\"א is taken as R. David Oppenheim, whose library the note calls אוצר ספרים לרד\"א. The numbers of codices (Oppenheim, De Rossi, Vatican) and the page numbers of *Pugio Fidei* are kept as printed, in Hebrew numerals, because the value of a first letter such as ז is not clear."
+ },
+ "5": {
+  "he": "בפרושו לתורה משנת ה' תפ\"ו",
+  "note": "The year is as printed (ה' תפ\"ו, checked in the enlarged scan). It does not fit R. Baḥya, who was a medieval author; it may be a misprint."
+ },
+ "6": {
+  "he": "וכי כן יכונה ספר האורה לר' יוסף גיקאטיליא",
+  "note": "The print has ספר האורה. The footnote on p. 37 of this edition (data/he/p075.txt) names Gikatilla's book שערי אורה, *Sha'arei Orah*. The print also has וכי כן, read as וכן, \"and so\"."
+ },
+ "7": {
+  "he": "אבודרהם דף למד ע\"ב",
+  "note": "למד is read as a number, 30 + 40 + 4 = 74, here and in עמוד למד and [למד ע\"ב] in the next notes."
+ },
+ "8": {
+  "he": "בקבץ רד\"א ס' זי\"ב במפוצמים",
+  "note": "מפוצמים (also מפוצמות) is a term for a group of codices by format, beside מרובעים, quartos; its sense is not settled, so the word is kept."
+ },
+ "9": {
+  "he": "ושגור בשמות מזויפים האלה הסופיי אי",
+  "note": "The print has הסופיי אי; it is read as הסופית אי, \"the ending -ai\", which the list of names after it shows."
+ }
+}

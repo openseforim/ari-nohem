@@ -59,9 +59,26 @@ Rome). The print marks it with `*)`; the reader gives it the number 1.
 The author's text is complete: the preface, the 31 chapters and the closing of the letter. The print dates the
 completion to Kislev 5399 (November–December 1638) and has no signature.
 
-Not translated: the notes of the edition, "by an anonymous man" (pp. 81–97, files p119–p135; they are keyed to page and
-line); the editor's Hebrew introduction (pp. III–XX, files p009–p026); the summaries of the chapters (pp. XXIII–XXXII,
-files p029–p038).
+The apparatus of the 1840 edition is translated too (10-Dec-2026), so the whole book is in the reader:
+
+| Part | Content | Printed pages | Files | Rows |
+|---|---|---|---|---|
+| 34 | The editor's preface (Fürst; with his Hebrew version of Zunz and 27 printed footnotes) | III–XVI | p009–p022 | 52 |
+| 35 | Introduction by an anonymous man | XVII–XX | p023–p026 | 37 |
+| 36 | The key: summaries of the chapters | XXIII–XXXII | p029–p038 | 198 |
+| 37 | Notes and additions (the keyed notes) | 81–91 | p119–p129 | 136 |
+| 38 | Notes and additions: the closing essay | 91–97 | p129–p135 | 80 |
+
+- The parts have the numbers 34–38 so that the addresses of parts 1–33 do not change. The order in the book is:
+  34, 35, part 1 (the author's preface), 36, parts 2–33, 37, 38.
+- The printed footnotes of the editor's preface start from 1 on each page; the reader numbers them 1–27 through the
+  part (`FN_SEQ` in `scripts/config.py`).
+- A keyed note starts with the page and the line of the text and the words it is on. `scripts/note_links.py` finds
+  the row of the text for each key and writes `data/en/part-37.links.json`; the builder makes the key a link and
+  puts "[note of the 1840 edition]" at the row of the text. Two links are set by hand (a misprinted key, and a
+  note without words of the text).
+- These pages were not compared with another edition: the Jerusalem 1929 edition does not have them.
+- Work files of this round: `data/work/part4/` (`merge4.py` joins the ten units; brief: `scripts/BRIEF-APPARATUS.md`).
 
 Structure of the text (from the raw OCR): Part One, chs. 1–10 (pp. 1–26); Part Two, chs. 11–23 (pp. 27–61); Part
 Three, chs. 24–31 (pp. 62–80), then the closing of the letter with the date (p. 80).

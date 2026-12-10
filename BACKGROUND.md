@@ -67,7 +67,7 @@ books, and most of all about the *Zohar*: Modena argues that it is a late work, 
 Acre in *Sefer Yuḥasin* about Moses de León. Part Three is about the results, among them the use of Kabbalah by
 Christians (the last chapter names Pico della Mirandola and Reuchlin). Chapter 29 says that print gave Kabbalah to
 any person with money, and broke the teaching from master to pupil. This short description comes from the edition's
-chapter summaries and from the studies; the chapters after the first are not yet translated here.
+chapter summaries and from the studies.
 
 ## 5. Chapter 1 and its books
 

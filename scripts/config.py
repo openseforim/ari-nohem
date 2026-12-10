@@ -7,8 +7,9 @@ SUBTITLE = "The Roaring Lion (1639): a rabbi's case against the Kabbalah and the
 EDITION = "ed. J. Fürst, Leipzig 1840"
 SCAN_NAME = "the scan of the National Library of Israel"
 NOTES_HEAD = ""
-REST = ("The notes of the edition (pp. 81–97), the editor's Hebrew introduction (pp. III–XX) and the summaries of "
-        "the chapters (pp. XXIII–XXXII)")
+REST = None
+# parts whose printed footnotes are numbered from 1 on each page: the reader numbers them through the part
+FN_SEQ = {34}
 
 # Page files are the images of the National Library of Israel copy, in the order of its viewer (140 images):
 # p007 Hebrew title; p009-p038 = pp. III-XXXII (roman page = file number - 6); p039-p135 = pp. 1-97 (page = file - 38).
@@ -183,6 +184,29 @@ PARTS = {
          "To Ḥamiz: do not answer and do not try to change my mind; the true tradition is that of Avot 1:1; the "
          "author asks pardon of any author he offended; dated Kislev 5399",
          ["p118+3"]),
+    34: ("The editor's preface",
+         "The apparatus of the 1840 edition starts here. Julius Fürst tells how he got the copy and why he prints "
+         "it; then, in Hebrew, Zunz's account of the rise of the Kabbalah and of its forged books, with long notes; "
+         "signed in Leipzig, 4 Tishri 5600 (pp. III–XVI)",
+         ["p009", "p010", "p011", "p012", "p013", "p014", "p015", "p016", "p017", "p018", "p019", "p020", "p021", "p022"]),
+    35: ("Introduction by an anonymous man",
+         "The second introduction of the edition, signed only \"an anonymous man\": Modena as the first to write "
+         "against the Kabbalah, the late date of its books, and the harm that came from the *Zohar* (pp. XVII–XX)",
+         ["p023", "p024", "p025", "p026"]),
+    36: ("The key: summaries of the chapters",
+         "\"A key to find the intent and the matter of each chapter of this book\": a foreword and a summary of "
+         "each of the 31 chapters (pp. XXIII–XXXII)",
+         ["p029", "p030", "p031", "p032", "p033", "p034", "p035", "p036", "p037", "p038"]),
+    37: ("Notes and additions",
+         "The notes of the edition, each on a page and a line of the text: Ḥamiz, Maimonides and his critics, the "
+         "likeness to Plato, the tsimtsum, passages of the *Zohar* that Christians used, and the story of the "
+         "jeweller and the priest (pp. 81–91)",
+         ["p119", "p120", "p121", "p122", "p123", "p124", "p125", "p126", "p127", "p128", "p129-10"]),
+    38: ("Notes and additions: the closing essay",
+         "The last note, an essay: the Kabbalah since the Ari is an invention, its parables lead to error, its "
+         "masters disagree, many of its books are forged, and Shabbetai Tsevi came out of it; signed \"an "
+         "anonymous man\" (pp. 91–97)",
+         ["p129+10", "p130", "p131", "p132", "p133", "p134", "p135"]),
 }
 
 ABOUT = """Judah Aryeh (Leone) Modena (1571–1648), rabbi and preacher in Venice, wrote <i>Ari Nohem</i> ("The Roaring
@@ -205,6 +229,7 @@ The print has faults (it was made from a late copy); a reading that looks wrong 
 <li><b>Compared:</b> the edition of N. S. Libowitz (Jerusalem 1929), made from a manuscript. Where it differs in
 sense from the 1840 print, a ⚠ note gives its reading; the Hebrew column stays the 1840 text. Its own notes are not
 reproduced. The manuscripts were not compared.</li>
+<li><b>The apparatus of the edition</b> (the last five parts): the editor's preface, the anonymous introduction, the key and the notes. Each keyed note has a link to the row of the text that it is on, and that row has a link to the note. The footnotes of the editor's preface are numbered through the part. These pages are not in the 1929 edition, so they were not compared.</li>
 <li><b>Rows:</b> one row for each printed sentence. In this print a sentence ends with a colon (:), and the full stop
 works as a comma.</li>
 <li><b>Elsewhere online:</b> Hebrew Wikisource has
@@ -233,7 +258,7 @@ WORK = {"schema": 1, "slug": "ari-nohem", "order": 28, "kind": "translation",
         "title": "Leone Modena, *Ari Nohem*", "short_title": "*Ari Nohem*", "title_he": TITLE_HE,
         "author": "Judah Aryeh (Leone) Modena (1571–1648)",
         "source_lang": "Hebrew",
-        "status_label": "Complete · the preface, 31 chapters and the closing of the letter",
+        "status_label": "Complete · the whole edition of 1840: the text, the introductions, the key and the notes",
         "start": "part-01.html", "start_label": "The author's preface",
         "summary": "A Venetian rabbi's case against the Kabbalah and the antiquity of the Zohar, written in 1639, "
                    "with an English translation.",

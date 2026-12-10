@@ -1,0 +1,50 @@
+{
+ "1": {
+  "he": "ואשליכהו לכלבי'",
+  "note": "The print has לכלבי with a stroke after the yod, read as an abbreviation of לכלבים, \"to the dogs\"."
+ },
+ "2": {
+  "he": "שאם תהיה התבה מנוקדת. או אי אפשר",
+  "note": "The print reads או, \"or\"; the English reads אז, \"then\", which the sense needs."
+ },
+ "3": {
+  "he": "בר אשית. הכוונה שאשית הבן",
+  "note": "The word בראשית is divided into בר, Aramaic \"son\", and אשית, \"I will set\". The print points the alef of אשית with qamats."
+ },
+ "4": {
+  "he": "אני לחם חייותם. אשר מן השמים ירד",
+  "note": "The print reads חייותם, \"their life\". The words follow John 6:35 and 6:41 (\"I am the bread of life\", \"the bread which came down from heaven\"); the next row follows John 6:51. The New Testament is not among the texts on disk, so these references are not checked."
+ },
+ "5": {
+  "he": "התרגום יונתן ב\"ע. וז\"ל בחכמא ברא",
+  "note": "Not checked: no Targum on Genesis except Onkelos is on disk. Onkelos on Gen 1:1 reads בקדמין; the reading בחכמא (\"with wisdom\") is not his."
+ },
+ "6": {
+  "he": "בעגות רצפים אסתתר שגופת ישו תאכלו",
+  "note": "An acrostic of the six letters of בראשית: ב(עגות) ר(צפים) א(סתתר) ש(גופת) י(שו) ת(אכלו). עגות רצפים is from 1 Kgs 19:6 (עגת רצפים). The Hebrew is rough; the English is literal."
+ },
+ "7": {
+  "he": "באתי רש ... באתי שרי",
+  "note": "Both are anagrams (\"substitution\") of the letters of בראשית. באתי שרי can be read \"I came, my prince\" or \"I came as a prince\"; it is tied to the title \"King of the Jews\" (John 19:19, not checked on disk)."
+ },
+ "8": {
+  "he": "ובא לדית הנצרי",
+  "note": "The print reads לדית, for לדת, \"to the religion\"."
+ },
+ "9": {
+  "he": "כפי המתיחסים אותם אליה לשם הזה",
+  "note": "Literal; אותם, \"them\", has no clear antecedent (perhaps the teachings or the books)."
+ },
+ "10": {
+  "he": "כמו לערך זין מאות שנים",
+  "note": "The print reads זין, \"seven\" (hundred years). From Naḥmanides (13th century) to 1840 is about six hundred years."
+ },
+ "11": {
+  "he": "החכם בעער ז\"ל. בספרו מכתות האמונה. שאמר בחלק שני דף ד' בהערה",
+  "note": "Probably Peter Beer and his history of the religious sects of the Jews (Geschichte, Lehren und Meinungen aller bestandenen und noch bestehenden religiösen Sekten der Juden, 2 vols., 1822–1823). The book is not on disk; the reference is not checked."
+ },
+ "12": {
+  "he": "לאו כל מוחא ומוחא סבל דא",
+  "note": "These exact words are not found in the Zohar on disk. Close: Tikkunei Zohar (Sefaria 231:5), דלאו כל מוחא יכיל למסבל האי; and Avodat ha-Kodesh 4:2 quotes R. Simeon bar Yoḥai \"in the introduction\" as לאו כל מוחא ומוחא סביל האי."
+ }
+}
