@@ -1,6 +1,6 @@
 # Leone Modena, *Ari Nohem*: Hebrew and English
 
-Site (not published yet): <https://openseforim.org/ari-nohem/>
+Site: <https://openseforim.org/ari-nohem/>
 
 Judah Aryeh (Leone) Modena (1571–1648), rabbi and preacher in Venice, wrote *Ari Nohem* ("The Roaring Lion") in 1639
 for his disciple Joseph Ḥamiz: thirty-one chapters that argue that the Kabbalah is neither a science nor an old
@@ -22,15 +22,33 @@ against the scan, an English translation, and the scripts that build the reader.
 | 9. Chapter 8 | pp. 18–20 | 09-Dec-2026. 14 rows; 13 notes. |
 | 10. Chapter 9 | pp. 20–24 | 09-Dec-2026. 36 rows; 21 notes. |
 | 11. Chapter 10 (end of Part One) | pp. 24–26 | 09-Dec-2026. 25 rows; 22 notes. |
+| 12. Chapter 11 (start of Part Two) | pp. 27–30 | 10-Dec-2026. 22 rows; 17 notes. |
+| 13. Chapter 12 | pp. 30–34 | 10-Dec-2026. 36 rows; 23 notes. |
+| 14. Chapter 13 | pp. 35–38 | 10-Dec-2026. 35 rows; 22 notes; 1 note of the author. |
+| 15. Chapter 14 | pp. 39–42 | 10-Dec-2026. 29 rows; 18 notes. |
+| 16. Chapter 15 | pp. 42–45 | 10-Dec-2026. 20 rows; 12 notes. |
+| 17. Chapter 16 | pp. 45–47 | 10-Dec-2026. 17 rows; 8 notes. |
+| 18. Chapter 17 | pp. 47–49 | 10-Dec-2026. 18 rows; 13 notes. |
+| 19. Chapter 18 | pp. 49–50 | 10-Dec-2026. 13 rows; 11 notes. |
+| 20. Chapter 19 | pp. 51–53 | 10-Dec-2026. 30 rows; 13 notes. |
+| 21. Chapter 20 | p. 54 | 10-Dec-2026. 7 rows; 1 note. |
+| 22. Chapter 21 | pp. 55–56 | 10-Dec-2026. 12 rows; 12 notes. |
+| 23. Chapter 22 | pp. 56–57 | 10-Dec-2026. 7 rows; 6 notes. |
+| 24. Chapter 23 (end of Part Two) | pp. 58–61 | 10-Dec-2026. 39 rows; 17 notes. |
 
 In all parts the Hebrew was checked against the scan line by line, and each reference in the English was compared
-with the Sefaria text on disk (lists: `data/work/pilot/refs.txt`, `data/work/part1/refs*.txt`). A source that is not
-on disk (the *Zohar*, *Sefer ha-Emunot*, *Ḥovot ha-Levavot*, *Akedat Yitsḥak*, *Tola'at Ya'akov*, Delmedigo) is
-given as the author gives it, and the note says that it is not checked. Chapters 2–10 were done by five agents, each
-with the brief `scripts/BRIEF.md`.
+with the Sefaria text on disk (lists: `data/work/pilot/refs.txt`, `data/work/part1/refs*.txt`,
+`data/work/part2/refs*.txt`). A source that is not on disk (*Sefer ha-Emunot*, *Beḥinat ha-Dat*, *Matsref
+la-Ḥokhmah*, *Sefer Yuḥasin*, *Iggeret Ḥamudot*, the responsa of Solomon Luria, *Tola'at Ya'akov*) is given as the
+author gives it, and the note says that it is not checked. The *Zohar* on disk has no leaf numbers: a passage of it
+was found by its words, and a leaf number is the author's. Chapters 2–10 were done by five agents and Chapters 11–23
+by nine, each with the brief `scripts/BRIEF.md`.
 
-Not translated yet: Parts Two and Three, Chapters 11–31, and the closing of the letter (pp. 27–80, files
-p065–p118); the notes of the edition, "by an anonymous man" (pp. 81–97, files p119–p135; they are keyed to page and
+Chapter 13 has the one footnote of the author in these parts (p. 37, on the books that Pico della Mirandola saw in
+Rome). The print marks it with `*)`; the reader gives it the number 1.
+
+Not translated yet: Part Three, Chapters 24–31, and the closing of the letter (pp. 62–80, files
+p100–p118); the notes of the edition, "by an anonymous man" (pp. 81–97, files p119–p135; they are keyed to page and
 line); the editor's Hebrew introduction (pp. III–XX, files p009–p026); the summaries of the chapters (pp. XXIII–XXXII,
 files p029–p038).
 
@@ -44,7 +62,7 @@ Three, chs. 24–31 (pp. 62–80), then the closing of the letter with the date 
   140 images of about 1000 × 1600 px. Page files `pNNN` follow the order of the library's viewer: p009–p038 are
   pp. III–XXXII (file number − 6), p039–p135 are pp. 1–97 (file number − 38).
 - **Compared edition:** N. S. Libowitz, Jerusalem 1929 (HebrewBooks 31447), made from a manuscript. The preface and
-  Chapters 1–10 were compared with it (its pp. 1–32); its readings are in the notes. It has a summary line under
+  Chapters 1–23 were compared with it (its pp. 1–74); its readings are in the notes. It has a summary line under
   each chapter heading, which the 1840 print lacks. The Hebrew column stays the 1840 text. Where the 1840 word is an
   error and the 1929 word is clear, the English follows 1929 and the note says so.
 - **Outside review:** `QUESTIONS_FOR_MODELS.md` (the questions) and `data/review/gpt-answers-2026-12-09.md` (the

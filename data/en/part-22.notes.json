@@ -1,0 +1,50 @@
+{
+ "1": {
+  "he": "שרשב\"י כתב או נכתב בימיו ס' הזוהר מסתם דברי רובם",
+  "note": "The Jerusalem 1929 edition reads שרשב\"י עצמו כתב, \"that R. Simeon himself wrote\", and כנראה מסתם דברי רובם, \"as is seen from the unqualified words of most of them\"."
+ },
+ "2": {
+  "he": "בפסקיו ההמה . נדפסו אצל תיקוני הזהר במנטובה שי\"ח לפ\"ק . כתב . נראה מדברים",
+  "note": "The year is read as שי\"ח, 5318 (1558): in this type the letters ח and ק are nearly alike, and the Jerusalem 1929 edition has שי\"ח. That edition reads בפסקיו פי\"ז, \"in his decisions, section 17\", for בפסקיו ההמה, and נראים מדברים, \"it is seen from words\"."
+ },
+ "3": {
+  "he": "שנראה שסובר שנכתב מידי רש\"בי",
+  "note": "The Jerusalem 1929 edition reads שנכתב מימי רשב\"י, \"that it was written from the days of R. Simeon\". It also omits the ע\"כ, \"thus far\", of the next row."
+ },
+ "4": {
+  "he": "אלא תופר התורה לכתבם",
+  "note": "The 1840 print has תופר (checked in the enlarged scan), \"sews\", which gives no sense; the Jerusalem 1929 edition has חופר, \"digs\". The translation reads הופר, \"a breach\", after the verse \"It is time to act for the Lord, they have made void (הפרו) your Torah\" (Ps 119:126). Not certain."
+ },
+ "5": {
+  "he": "מהורר ישראל מריגיו ז\"ל",
+  "note": "The name is not identified; the spelling of the transliteration is not certain. The Jerusalem 1929 edition reads מהר\"ם מרוזיגו, a different name. In the quotation it reads לאומרם בכתב, \"to say them in writing\", for לימדם בכתב, and שחבר המשנה, \"who composed the Mishnah\"."
+ },
+ "6": {
+  "he": "כדי שיוכלו העניים ללמוד בו",
+  "note": "The Jerusalem 1929 edition reads כדי שיוכלו העניים לקנות אותו כמו העשירים, \"so that the poor may be able to buy it like the rich\"."
+ },
+ "7": {
+  "he": "ותירוץ למהר\"י בפסקיו",
+  "note": "In the 1840 text Mahari can be R. Israel, named just before. The Jerusalem 1929 edition reads למהר\"י דלטא\"ש בפסקו, \"of R. Isaac de Lattes in his decision\"."
+ },
+ "8": {
+  "he": "יתראה קל וחומר . לא לבד של שעוה . ימסה בעצמו ממש",
+  "note": "The rendering is not certain. The Jerusalem 1929 edition reads ותראה קל וחומר לא לבד של שעוה [ימסה] מכמה צדדים, אלא גם כן בעצמו ממש, \"and you will see an argument from light to heavy that not only is of wax [and will melt] from many sides, but also in itself, really\"; it confirms בפי\"ז, \"in Chapter 17\"."
+ },
+ "9": {
+  "he": "בוצינא דנהורא . דרא דהוא בגוויה",
+  "note": "The Jerusalem 1929 edition reads בוצינא דנהורא זכאה דרא דהוא בגוויה, \"Lamp of light; happy is the generation in which he is\". The words \"Lamp of light\" are not found as a title of R. Simeon in the *Zohar* text on disk."
+ },
+ "10": {
+  "he": "נמצא רב נחמן רב יצחק ר' יוסף דאמרי תרווייהו . א\"כ איפוא איננו קדמון כסברותיו",
+  "note": "The Jerusalem 1929 edition reads רב נחמן ורבה ורב יוסף, \"Rav Naḥman and Rabbah and Rav Joseph\", and כסברותנו, \"according to our opinions\". The passage is not found in the *Midrash ha-Ne'lam* on Toledot in the *Zohar* text on disk, and *Me'or Einayim* is not on disk: the quotation is not checked."
+ },
+ "11": {
+  "he": "אע\"פ שנעשו על פיו יותר מג' מאות שנה אחר מותו",
+  "note": "The Jerusalem 1929 edition reads יותר מסך ששים שנה, \"more than sixty years in all\"; its footnote says that the earlier print reads \"more than three hundred years\", and that this refers to the *Zohar*."
+ },
+ "12": {
+  "he": "ושהמציאו מנהגי התפילות . שהונהגו ת\"ת שנים אח\"כ",
+  "note": "ת\"ת is 800. The Jerusalem 1929 edition reads ושהמציאו הדברים לפני רשב\"י שמות החכמים שהיו הרבה זמן אחריו, הן כי תראה בו אפילו מנהגי התפלות, \"and that they invented the things [as] before R. Simeon, names of the sages who were long after him; and because you see in it even customs of the prayers\". Later it reads קל וחומר מדברים שבע\"פ מהדינים, \"from the oral things of the laws\", and סכל היה המחבר מחדש הספר שלא נשמר, \"a fool was the author who innovated the book, who did not guard himself\"."
+ }
+}
