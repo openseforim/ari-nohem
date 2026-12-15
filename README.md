@@ -1,13 +1,17 @@
 # Leone Modena, *Ari Nohem*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/ari-nohem/>
-
 Judah Aryeh (Leone) Modena (1571–1648), rabbi and preacher in Venice, wrote *Ari Nohem* ("The Roaring Lion") in 1639
 for his disciple Joseph Ḥamiz: thirty-one chapters that argue that the Kabbalah is neither a science nor an old
 tradition, and that the *Zohar* is not the work of Rabbi Simeon bar Yoḥai. This repository holds a Hebrew text checked
 against the scan, an English translation, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/ari-nohem](https://openseforim.org/ari-nohem/)**
+
+- **Status:** Complete · the whole edition of 1840: the text, the introductions, the key and the notes
+- **Cite:** Leone Modena, *Ari Nohem*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/ari-nohem/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/ari-nohem/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -127,3 +131,7 @@ Three, chs. 24–31 (pp. 62–80), then the closing of the letter with the date 
 ## Licence
 
 Texts and translation: CC BY-SA 4.0 (see `LICENSE`).
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
