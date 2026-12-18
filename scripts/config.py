@@ -216,6 +216,14 @@ Rabbi Simeon bar Yoḥai. It is the first long attack on the Kabbalah by a rabbi
 manuscript for two hundred years; Julius Fürst printed it at Leipzig in 1840. No complete English translation is
 known."""
 
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). One row is one heading or one passage. The print sets a whole chapter as
+one paragraph; the rows here end at a colon of the print (its strong stop), chosen by the editor. Boxes marked "p. N"
+in the Hebrew show where a printed page begins; they link to {scan_name}, and the <b>Scan</b> button at the top shows
+the page beside the text. References in <span class="ref">[gray brackets]</span> are the translator's; the author's own
+square brackets are given as parentheses in the English. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering or reading. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed."""
+
 BACKGROUND_BLURB = ("The author, his pupil Joseph Ḥamiz, the plan of the work, the books cited in Chapter 1, "
                     "and the history of the manuscripts and the editions.")
 
