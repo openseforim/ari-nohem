@@ -9,10 +9,19 @@ abstract: "A Venetian rabbi's case against the Kabbalah and the antiquity of the
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/ari-nohem/"
 repository-code: "https://github.com/openseforim/ari-nohem"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Leone Modena"
+  - "Kabbalah"
+  - "Zohar"
+  - "anti-Kabbalah polemic"
+  - "Venice"
+  - "17th century"
 doi: "10.5281/zenodo.25419335"
