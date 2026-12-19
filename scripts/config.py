@@ -275,5 +275,5 @@ WORK = {"schema": 1, "slug": "ari-nohem", "order": 28, "kind": "translation",
                          "scan_rights": {"name": "public domain"}},
         "method": "Hebrew and English in aligned rows; Hebrew from Kraken OCR checked against the scan.",
         "cite": "Leone Modena, *Ari Nohem*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/ari-nohem/", "repo": "https://github.com/openseforim/ari-nohem",
+        "url": "https://openseforim.org/ari-nohem/", "repo": "https://github.com/openseforim/ari-nohem", "doi": "10.5281/zenodo.25419335",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
